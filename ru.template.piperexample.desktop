@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.piperexample
+Exec=/usr/bin/ru.template.piperexample
+Name=Piper TTS
+Name[ru]=Piper TTS
+
+[X-Application]
+Permissions=Audio
+OrganizationName=ru.template
+ApplicationName=piperexample
+ExecDBus=/usr/bin/ru.template.piperexample

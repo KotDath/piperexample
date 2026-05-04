@@ -1,0 +1,13 @@
+# Model files (downloaded separately)
+models/*.onnx
+models/*.json
+models/espeak-ng-data/
+
+# Build directories
+build/
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user
+CMakeLists.txt.user.*
